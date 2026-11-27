@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aerospace Analyst</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      h1 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        padding: 0 1rem;
+        width: 100%;
+        font-family: "Outfit", sans-serif;
+        text-align: center;
+        font-weight: bold;
+        font-style: normal;
+        font-size: clamp(1.75rem, 7.2vw, 5rem);
+        white-space: normal;
+        color: white;
+        text-shadow: 0 2px 18px rgb(0 0 0 / 35%);
+      }
+
+      h2 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        padding: 0 1rem;
+        width: 100%;
+        font-family: "Outfit", sans-serif;
+        text-align: center;
+        font-weight: bold;
+        font-style: italic;
+        font-size: clamp(0.75rem, 5vw, 2rem);
+        white-space: normal;
+        color: white;
+        text-shadow: 0 2px 18px rgb(0 0 0 / 35%);
+      }
+
+      .orbit-stage {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        margin: 60px auto 0;
+        width: min(94vw, 900px);
+        height: clamp(160px, 22vw, 240px);
+      }
+
+      /* ORBIT BALL STUFF
+      .orbit-track {
+        position: absolute;
+        inset: 8px clamp(20px, 3vw, 28px);
+        border-radius: 50%;
+      }
+
+      .orbit-track {
+        z-index: 2;
+        animation: orbit 1.4s linear infinite;
+        transform-origin: center;
+      }
+
+      .orbit-ball {
+        position: absolute;
+        top: 50%;
+        left: 100%;
+        width: 22px;
+        aspect-ratio: 1;
+        transform: translate(-50%, -50%);
+      }
+
+      .orbit-ball__sphere {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle at 30% 25%,
+          white 0 6%,
+          #b6fbff 18%,
+          #19d9ff 48%,
+          #0870db 78%,
+          #062e85 100%
+        );
+        box-shadow: 0 0 16px 3px rgba(82, 235, 255, 0.65);
+        animation: keep-sphere-round 1.4s linear infinite;
+      }
+
+      @keyframes orbit {
+        from {
+          transform: scaleY(0.4) rotate(0deg);
+        }
+        to {
+          transform: scaleY(0.4) rotate(360deg);
+        }
+      }
+
+      @keyframes keep-sphere-round {
+        from {
+          transform: rotate(0deg) scaleY(2.5);
+        }
+        to {
+          transform: rotate(-360deg) scaleY(2.5);
+        }
+      }
+      */
+
+      html {
+        min-height: 100%;
+        background-color: rgb(19, 19, 19);
+      }
+
+      body {
+        display: block;
+        height: 100vh;
+        height: 100dvh;
+        margin: 0;
+        overflow: hidden;
+        background: rgb(19, 19, 19)
+          /* linear-gradient(to bottom, black 0%, rgb(1, 93, 93) 100%) */
+          no-repeat;
+        background-size: 100% 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="orbit-stage">
+      <!-- ORBITING BALL: remove these markers to turn the ball back on.
+      <div class="orbit-track" aria-hidden="true">
+        <span class="orbit-ball"><span class="orbit-ball__sphere"></span></span>
+      </div>
+      -->
+      <h1>Aerospace Analyst</h1>
+      <h2>Essays on Aerospace Engineering, Policy, and Science</h2>
+    </main>
+  </body>
+</html>
